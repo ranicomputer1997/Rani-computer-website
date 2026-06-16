@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rani Computer Sales and Service Center</title>
+
+<meta name="description" content="Rani Computer Sales and Service Center, Madurai. Sales, Service, Upgrades, Networking, Data Recovery, Laptops, Desktops and Accessories since 1997.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+overflow-x:hidden;
+}
+
+:root{
+--gold:#d4af37;
+--dark:#0f0f0f;
+--card:#171717;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:rgba(0,0,0,0.95);
+border-bottom:2px solid var(--gold);
+z-index:1000;
+}
+
+.navbar{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 20px;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:70px;
+height:70px;
+border-radius:50%;
+object-fit:cover;
+border:2px solid var(--gold);
+}
+
+.logo-text h2{
+color:var(--gold);
+font-size:22px;
+}
+
+.logo-text p{
+font-size:12px;
+color:#ccc;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+font-weight:500;
+}
+
+nav a:hover{
+color:var(--gold);
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
+url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.hero h1{
+font-size:3.5rem;
+color:var(--gold);
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.2rem;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:var(--gold);
+color:black;
+font-weight:600;
+text-decoration:none;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+section{
+padding:100px 20px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+.title{
+text-align:center;
+font-size:2.5rem;
+color:var(--gold);
+margin-bottom:50px;
+}
+
+.about-box{
+background:var(--card);
+padding:30px;
+border-radius:15px;
+border:1px solid #2c2c2c;
+line-height:1.9;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:var(--card);
+padding:25px;
+border-radius:15px;
+border:1px solid #2a2a2a;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:var(--gold);
+}
+
+.card h3{
+color:var(--gold);
+margin-bottom:15px;
+}
+
+.card ul{
+padding-left:18px;
+}
+
+.card li{
+margin-bottom:8px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+font-size:18px;
+margin:12px 0;
+}
+
+.contact-btn{
+display:inline-block;
+margin:10px;
+padding:12px 25px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+}
+
+.map{
+background:var(--gold);
+color:black;
+}
+
+.call{
+background:white;
+color:black;
+}
+
+footer{
+background:black;
+padding:25px;
+text-align:center;
+border-top:2px solid var(--gold);
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+width:65px;
+height:65px;
+background:#25D366;
+color:white;
+font-size:30px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+text-decoration:none;
+box-shadow:0 0 20px rgba(0,0,0,.5);
+z-index:999;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+
+nav{
+display:none;
+}
+
+.logo-text h2{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="navbar">
+
+<div class="logo">
+<img src="logo.png" alt="Rani Computer Logo">
+
+<div class="logo-text">
+<h2>Rani Computer</h2>
+<p>Established Since 1997</p>
+</div>
+</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#products">Products</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</div>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Rani Computer Sales & Service Center</h1>
+
+<p>
+Trusted Technology Partner in Madurai Since 1997.<br>
+Sales, Service, Upgrades, Networking, Data Recovery,
+Computer Accessories and Genuine Spare Parts.
+</p>
+
+<a href="#contact" class="btn">Contact Us</a>
+
+</div>
+
+</section>
+
+<section id="about">
+<div class="container">
+
+<h2 class="title">About Us</h2>
+
+<div class="about-box">
+Rani Computer Sales and Service Center has been serving customers since 1997.
+We specialize in laptop and desktop sales, computer repair, networking,
+hardware upgrades, software installation, data recovery and genuine spare parts.
+Our commitment to quality service and customer satisfaction has made us a trusted
+name in Madurai for more than two decades.
+</div>
+
+</div>
+</section>
+
+<section id="products">
+<div class="container">
+
+<h2 class="title">Products Available</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Laptops</h3>
+<ul>
+<li>Core i3 Laptops</li>
+<li>Core i5 Laptops</li>
+<li>Core i7 Laptops</li>
+<li>Core 2 Duo Laptops</li>
+<li>Dual Core Laptops</li>
+<li>P4 Laptops</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Desktop Systems</h3>
+<ul>
+<li>Core i3 Systems</li>
+<li>Core i5 Systems</li>
+<li>Core i7 Systems</li>
+<li>Core 2 Duo Systems</li>
+<li>Dual Core Systems</li>
+<li>P4 Systems</li>
+<li>P3 Systems</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Monitors</h3>
+<ul>
+<li>15'' LCD / LED</li>
+<li>17'' LCD / LED</li>
+<li>19'' LCD / LED</li>
+<li>20'' LCD / LED</li>
+<li>22'' LCD / LED</li>
+<li>24'' LCD / LED</li>
+<li>15'' & 17'' CRT Monitors</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Storage & RAM</h3>
+<ul>
+<li>1TB HDD</li>
+<li>500GB HDD</li>
+<li>250GB HDD</li>
+<li>160GB HDD</li>
+<li>80GB HDD</li>
+<li>40GB HDD</li>
+<li>20GB HDD</li>
+<li>256MB - 8GB RAM</li>
+<li>DDR1, DDR2, DDR3</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+
+<h2 class="title">Our Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Computer Repair</h3>
+<ul>
+<li>Laptop Repair</li>
+<li>Desktop Repair</li>
+<li>Motherboard Repair</li>
+<li>Hardware Troubleshooting</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Software Support</h3>
+<ul>
+<li>Windows Installation</li>
+<li>Software Installation</li>
+<li>Virus Removal</li>
+<li>System Optimization</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Advanced Solutions</h3>
+<ul>
+<li>Data Recovery</li>
+<li>Networking Setup</li>
+<li>Printer Support</li>
+<li>AMC Contracts</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Brands Available</h3>
+<ul>
+<li>HP</li>
+<li>Dell</li>
+<li>Lenovo</li>
+<li>Acer</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container contact">
+
+<h2 class="title">Contact Us</h2>
+
+<p>📞 9344150137</p>
+<p>📞 9842506707</p>
+<p>📧 ranicomputer1997@gmail.com</p>
+<p>📍 Yanaikkal Street, Simmakkal, Madurai - 625001</p>
+
+<a href="tel:9344150137" class="contact-btn call">
+Call Now
+</a>
+
+<a href="https://maps.app.goo.gl/8ix7M8xDT7gJmCSh7?g_st=iw"
+target="_blank"
+class="contact-btn map">
+View Location
+</a>
+
+</div>
+</section>
+
+<footer>
+<p>
+© 2025 Rani Computer Sales and Service Center |
+Established Since 1997 |
+Madurai
+</p>
+</footer>
+
+<a
+class="whatsapp"
+href="https://wa.me/919344150137"
+target="_blank">
+💬
+</a>
+
+</body>
+</html>
